@@ -16,11 +16,12 @@ remembers the route per player and sends you back to the exact portal you left f
 
 ## Installation
 
-1. Drop `portalsymmetry-<version>.jar` into `plugins/`
+1. Drop `portalsymmetry-<version>-mc1.21-26.3.jar` into `plugins/`
 2. Start the server
 3. Optionally tweak `plugins/PortalSymmetry/config.yml`
 
-No client-side mod, no dependencies.
+No client-side mod, no dependencies. The `mc1.21-26.3` part of the filename is
+the range of Minecraft versions the jar is built for.
 
 ## Commands
 

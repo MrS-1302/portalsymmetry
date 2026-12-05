@@ -1,0 +1,17 @@
+name: PortalSymmetry
+version: '${version}'
+main: io.github.mrs1302.portalsymmetry.PortalSymmetryPlugin
+api-version: '1.21'
+description: '${description}'
+author: MrS-1302
+website: '${website}'
+commands:
+  portalsymmetry:
+    description: Manage PortalSymmetry.
+    usage: /portalsymmetry <status|reload|clear>
+    aliases: [psym]
+    permission: portalsymmetry.admin
+permissions:
+  portalsymmetry.admin:
+    description: Allows using the PortalSymmetry admin command.
+    default: op

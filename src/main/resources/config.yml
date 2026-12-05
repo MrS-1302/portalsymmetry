@@ -1,0 +1,10 @@
+# PortalSymmetry - Nether portals that remember where you came from.
+enabled: true
+
+# Two portal blocks are treated as "the same portal" when their centres are
+# within this many blocks of each other. Vanilla portals are at most 4 blocks
+# wide, so 4 covers a full frame while still telling neighbouring portals apart.
+match-distance: 4
+
+# Oldest routes are dropped once a player exceeds this many links.
+max-links-per-player: 32
